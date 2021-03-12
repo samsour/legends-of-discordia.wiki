@@ -1,1 +1,1 @@
-equipment-system.png
+![Equipment System](https://media.discordapp.net/attachments/817919185480450069/818598874670956574/unknown.png?width=2512&height=1274)
